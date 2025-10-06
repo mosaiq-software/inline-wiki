@@ -3,8 +3,6 @@ import '@mantine/dropzone/styles.css';
 import '@mantine/notifications/styles.css';
 import '@mantine/charts/styles.css';
 import { UserProvider } from '@/contexts/user-context';
-import { ProjectProvider } from '@/contexts/project-context';
-import { WorkerProvider } from '@/contexts/worker-context';
 import { createTheme, MantineProvider } from '@mantine/core';
 import { Notifications } from '@mantine/notifications';
 import React from 'react';
@@ -22,11 +20,7 @@ const App = () => {
             <BrowserRouter>
                 <Notifications />
                 <UserProvider>
-                    <ProjectProvider>
-                        <WorkerProvider>
-                            <Router />
-                        </WorkerProvider>
-                    </ProjectProvider>
+                    <Router />
                 </UserProvider>
             </BrowserRouter>
         </MantineProvider>
